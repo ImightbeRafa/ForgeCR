@@ -72,7 +72,7 @@ export function checkoutPage() {
         ${field('comentarios', 'Comentarios (opcional)', '<textarea id="comentarios" name="comentarios" rows="2" placeholder="Instrucciones especiales de entrega…"></textarea>')}
       </fieldset>
 
-      <div class="hp" aria-hidden="true"><label>No llenar este campo<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="hp" aria-hidden="true" inert><label>No llenar este campo<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
       <button class="btn btn-cta btn-lg btn-block submit-desktop" type="submit" data-submit><span data-submit-label>Confirmar pedido</span></button>
       <p class="secure-note">${icons.lock} Tus datos solo se usan para procesar y entregar tu pedido.</p>

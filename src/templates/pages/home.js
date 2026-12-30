@@ -1,4 +1,5 @@
 import { SITE, FAQ, PRICE, REVIEWS, REVIEWS_ARE_PLACEHOLDERS, formatCRC } from '../../../shared/catalog.js';
+import { productJsonLd } from '../../../shared/feed.js';
 import { layout, readFragment, faqList, faqJsonLd, esc } from '../layout.js';
 import { buybox, reelsSection, stickyBar } from '../sections/buybox.js';
 
@@ -63,6 +64,7 @@ export function homePage(cat) {
     css: ['/src/styles/pdp.css'],
     image: '/images/product/pack-back-1200.webp',
     head: `
+  <link rel="alternate" type="application/rss+xml" title="Product feed" href="${SITE.url}/feed.xml">
   <link rel="preload" as="image" type="image/webp" href="/images/product/wear-man-800.webp" imagesrcset="/images/product/wear-man-400.webp 400w, /images/product/wear-man-800.webp 800w, /images/product/wear-man-1200.webp 1200w" imagesizes="(max-width: 768px) 70vw, 44vw" fetchpriority="high">`,
     main,
     jsonld: [
@@ -73,21 +75,7 @@ export function homePage(cat) {
         url: SITE.url,
         sameAs: [SITE.instagram]
       },
-      {
-        '@context': 'https://schema.org',
-        '@type': 'Product',
-        name: 'Arnés ForgeCR',
-        description: 'Arnés postural de alto rendimiento',
-        image: [`${SITE.url}/images/product/pack-back-1200.webp`],
-        brand: { '@type': 'Brand', name: SITE.name },
-        offers: {
-          '@type': 'Offer',
-          price: PRICE,
-          priceCurrency: 'CRC',
-          availability: 'https://schema.org/InStock',
-          url: SITE.url
-        }
-      },
+      productJsonLd(cat, { description: 'Arnés postural de alto rendimiento' }),
       faqJsonLd(FAQ)
     ]
   });

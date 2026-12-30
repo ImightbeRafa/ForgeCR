@@ -12,6 +12,7 @@ import {
   EXCHANGE_POLICY,
   formatCRC
 } from '../../../shared/catalog.js';
+import { productJsonLd } from '../../../shared/feed.js';
 import { layout, esc, faqList, faqJsonLd } from '../layout.js';
 import { buybox, frameImg, reelsSection, stickyBar } from '../sections/buybox.js';
 
@@ -297,21 +298,7 @@ ${stickyBar()}
     head: `<link rel="preload" as="image" type="image/webp" href="/images/product/pack-back-800.webp" imagesrcset="/images/product/pack-back-400.webp 400w, /images/product/pack-back-800.webp 800w, /images/product/pack-back-1200.webp 1200w" imagesizes="(max-width:899px) min(360px, 88vw), min(560px, 48vw)" fetchpriority="high">`,
     bodyClass: 'page-pdp',
     jsonld: [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'Product',
-        name: PRODUCT.name,
-        description: PRODUCT.tagline,
-        image: [`${SITE.url}/images/product/pack-back-1200.webp`],
-        brand: { '@type': 'Brand', name: SITE.name },
-        offers: {
-          '@type': 'Offer',
-          priceCurrency: 'CRC',
-          price: PRICE,
-          availability: 'https://schema.org/InStock',
-          url: `${SITE.url}${PRODUCT.path}`
-        }
-      },
+      productJsonLd(cat),
       faqJsonLd(FAQ)
     ],
     main

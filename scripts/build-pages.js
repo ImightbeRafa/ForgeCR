@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadEnv } from 'vite';
 import { buildCatalog, readConfig, SITE, PRODUCT } from '../shared/catalog.js';
+import { buildFeedXml } from '../shared/feed.js';
 import { homePage } from '../src/templates/pages/home.js';
 import { productPage } from '../src/templates/pages/product.js';
 import { checkoutPage } from '../src/templates/pages/checkout.js';
@@ -60,6 +61,8 @@ export function generatePages(mode = 'production') {
     path.join(root, 'public/robots.txt'),
     `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /checkout/\nDisallow: /pedido/\nDisallow: /success.html\nDisallow: /error.html\n\nSitemap: ${SITE.url}/sitemap.xml\n`
   );
+  // Same catalog/stock source as the pages — Vite copies public/ into dist/.
+  fs.writeFileSync(path.join(root, 'public/feed.xml'), buildFeedXml(cat));
 
   return Object.keys(pages);
 }
