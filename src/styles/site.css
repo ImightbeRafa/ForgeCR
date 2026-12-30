@@ -168,8 +168,10 @@ main {
 #tallas-pdp,
 #en-uso,
 #beneficios,
-#pedido {
-  scroll-margin-top: calc(var(--header-h) + 12px);
+#pedido,
+.bb-sizes,
+.bb-sizes__second {
+  scroll-margin-top: calc(var(--header-h) + 24px);
 }
 
 body.has-sticky-buy {

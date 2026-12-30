@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>ForgeCR</title>
+    <link>https://www.forge.shopping</link>
+    <description>Arnés ForgeCR — Soporte postural de alto rendimiento para tu día a día</description>
+    <item>
+      <g:id>arnes-ml</g:id>
+      <g:item_group_id>arnes-forgecr</g:item_group_id>
+      <g:title>Arnés ForgeCR · Talla M/L</g:title>
+      <g:description>Soporte postural de alto rendimiento para tu día a día</g:description>
+      <g:link>https://www.forge.shopping/producto/arnes-forgecr/</g:link>
+      <g:image_link>https://www.forge.shopping/images/product/pack-back-1200.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>14900 CRC</g:price>
+      <g:brand>ForgeCR</g:brand>
+      <g:size>M/L</g:size>
+    </item>
+    <item>
+      <g:id>arnes-xl</g:id>
+      <g:item_group_id>arnes-forgecr</g:item_group_id>
+      <g:title>Arnés ForgeCR · Talla XL</g:title>
+      <g:description>Soporte postural de alto rendimiento para tu día a día</g:description>
+      <g:link>https://www.forge.shopping/producto/arnes-forgecr/</g:link>
+      <g:image_link>https://www.forge.shopping/images/product/pack-back-1200.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>14900 CRC</g:price>
+      <g:brand>ForgeCR</g:brand>
+      <g:size>XL</g:size>
+    </item>
+    <item>
+      <g:id>arnes-2xl</g:id>
+      <g:item_group_id>arnes-forgecr</g:item_group_id>
+      <g:title>Arnés ForgeCR · Talla 2XL</g:title>
+      <g:description>Soporte postural de alto rendimiento para tu día a día</g:description>
+      <g:link>https://www.forge.shopping/producto/arnes-forgecr/</g:link>
+      <g:image_link>https://www.forge.shopping/images/product/pack-back-1200.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>14900 CRC</g:price>
+      <g:brand>ForgeCR</g:brand>
+      <g:size>2XL</g:size>
+    </item>
+    <item>
+      <g:id>arnes-3xl</g:id>
+      <g:item_group_id>arnes-forgecr</g:item_group_id>
+      <g:title>Arnés ForgeCR · Talla 3XL</g:title>
+      <g:description>Soporte postural de alto rendimiento para tu día a día</g:description>
+      <g:link>https://www.forge.shopping/producto/arnes-forgecr/</g:link>
+      <g:image_link>https://www.forge.shopping/images/product/pack-back-1200.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>14900 CRC</g:price>
+      <g:brand>ForgeCR</g:brand>
+      <g:size>3XL</g:size>
+    </item>
+    <item>
+      <g:id>arnes-4xl</g:id>
+      <g:item_group_id>arnes-forgecr</g:item_group_id>
+      <g:title>Arnés ForgeCR · Talla 4XL</g:title>
+      <g:description>Soporte postural de alto rendimiento para tu día a día</g:description>
+      <g:link>https://www.forge.shopping/producto/arnes-forgecr/</g:link>
+      <g:image_link>https://www.forge.shopping/images/product/pack-back-1200.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>14900 CRC</g:price>
+      <g:brand>ForgeCR</g:brand>
+      <g:size>4XL</g:size>
+    </item>
+  </channel>
+</rss>

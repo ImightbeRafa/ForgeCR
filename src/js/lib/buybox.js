@@ -115,7 +115,12 @@ export function initBuybox(root = document.querySelector('[data-buybox]')) {
     sizesBox?.classList.add('is-invalid');
     if (hint) hint.textContent = pack === 2 && keyA ? 'Elegí la talla de la segunda unidad' : 'Elegí tu talla para continuar';
     const target = pack === 2 && keyA ? second : sizesBox;
-    target?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    // Landing under the sticky header blocks chip clicks — clear the header height.
+    if (target) {
+      const headerH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 64;
+      const y = target.getBoundingClientRect().top + window.pageYOffset - headerH - 24;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    }
     const chip = target?.querySelector(pack === 2 && keyA ? '[data-size-key-b]:not([disabled])' : '[data-size-key]:not([disabled])');
     chip?.focus({ preventScroll: true });
   }
